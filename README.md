@@ -10,6 +10,14 @@ Hi, I’m **Shivam Ramesh Kurlekar**, a Computer Science Engineering student. My
 ## ✦ Featured projects
 
 <p align="center">
+  <a href="https://github.com/bemo-codes/folio-rag"><img src="./assets/folio.svg" alt="Folio — Ask questions about your documents and open citations to check the original passages. Django · ChromaDB · Ollama · RAG" width="764"></a>
+  <br>
+  <a href="https://bemo-codes.github.io/folio-rag/"><strong>Try the interactive demo</strong></a> · <a href="https://github.com/bemo-codes/folio-rag">View source</a>
+  <br>
+  <sub>The demo uses sample documents and prewritten answers. Run Folio locally to ask about your own files.</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/bemo-codes/Movie-Recommendation-Engine"><img src="./assets/movies.svg" alt="Movie Recommender — Pick a film and find similar titles in the TMDB 5000 dataset. TF-IDF   ·   Cosine similarity" width="380"></a>
   <a href="https://github.com/bemo-codes/Platform-Surveillance-System"><img src="./assets/system.svg" alt="Platform Surveillance — Track CPU, RAM, disk and network usage. Get alerts by email. psutil   ·   Email alerts" width="380"></a>
   <a href="https://github.com/bemo-codes/Customer-Segmentation-System"><img src="./assets/segments.svg" alt="Customer Segmentation — Explore how K-means groups customers with similar traits. K-means   ·   StandardScaler" width="380"></a>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="764" height="176" viewBox="0 0 764 176" role="img">
+<title>Folio · Local document Q&amp;A</title>
+<defs>
+<clipPath id="card"><rect width="764" height="176" rx="13"/></clipPath>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#11122f"/><stop offset=".56" stop-color="#286769"/><stop offset="1" stop-color="#abe3b6"/></linearGradient>
+<linearGradient id="dusk"><stop offset=".38" stop-color="#10132d"/><stop offset=".68" stop-color="#10132d" stop-opacity="0"/></linearGradient>
+<path id="pine" d="M0 0h4v6h3v6h3v4H7v4h5v5h3v5h-5v4h6v6h4v5H-16v-5h4v-6h6v-4h-5v-5h3v-5h5v-4h-3v-4h3V6h3z"/>
+<path id="spark" d="M-2-7h4v5h5v4H2v5h-4V2h-5v-4h5z"/>
+</defs>
+<style>@media(prefers-reduced-motion:no-preference){@keyframes glow{50%{opacity:.42}}.stars{animation:glow 3s infinite}}</style>
+<g clip-path="url(#card)">
+<rect width="764" height="176" fill="url(#sky)"/>
+<g fill="#fff5ce" class="stars"><path d="M380 58h2v2h-2zM404 51h2v2h-2zM525 63h2v2h-2zM588 17h2v2h-2zM436 24h2v2h-2zM602 26h2v2h-2zM739 43h2v2h-2zM617 37h2v2h-2zM399 12h2v2h-2zM602 80h2v2h-2zM383 26h2v2h-2zM405 19h2v2h-2zM436 34h2v2h-2zM418 84h2v2h-2zM747 43h2v2h-2zM721 17h2v2h-2zM435 58h2v2h-2zM688 93h2v2h-2zM598 11h2v2h-2zM710 40h2v2h-2zM736 79h2v2h-2zM628 7h2v2h-2zM682 86h2v2h-2zM594 62h2v2h-2zM480 26h2v2h-2zM453 73h2v2h-2zM695 32h2v2h-2zM495 98h2v2h-2zM690 77h2v2h-2zM716 73h2v2h-2zM696 9h2v2h-2zM452 82h2v2h-2zM690 92h2v2h-2zM451 12h2v2h-2zM518 88h2v2h-2zM383 61h2v2h-2zM500 95h2v2h-2zM512 58h2v2h-2zM487 61h2v2h-2zM431 27h2v2h-2zM725 51h2v2h-2zM450 28h2v2h-2z"/><use xlink:href="#spark" x="510" y="56"/><use xlink:href="#spark" x="655" y="28"/><use xlink:href="#spark" x="687" y="84"/></g>
+<path fill="#ffe8b1" d="M720 19h10v4h-9v6h-4v14h5v5h14v-4h5v7h-5v4h-18v-4h-6v-6h-4V29h4v-6h8z"/>
+<path fill="#275361" d="M300 92h104V76h34V62h18v10h24v12h14v8h24v10h30v10h76V99h28V87h21V76h19v-9h16v13h26V63h32v120H300z"/>
+<g fill="#132c40"><use xlink:href="#pine" transform="translate(378 98) scale(1)"/><use xlink:href="#pine" transform="translate(388 108) scale(1.4)"/><use xlink:href="#pine" transform="translate(398 113) scale(1)"/><use xlink:href="#pine" transform="translate(408 111) scale(1.4)"/><use xlink:href="#pine" transform="translate(418 102) scale(0.7)"/><use xlink:href="#pine" transform="translate(428 100) scale(0.7)"/><use xlink:href="#pine" transform="translate(438 119) scale(0.7)"/><use xlink:href="#pine" transform="translate(448 107) scale(1.4)"/><use xlink:href="#pine" transform="translate(458 113) scale(1)"/><use xlink:href="#pine" transform="translate(468 115) scale(0.7)"/><use xlink:href="#pine" transform="translate(478 124) scale(1.4)"/><use xlink:href="#pine" transform="translate(488 122) scale(1)"/><use xlink:href="#pine" transform="translate(498 120) scale(1.4)"/><use xlink:href="#pine" transform="translate(508 123) scale(1.4)"/><use xlink:href="#pine" transform="translate(518 129) scale(1.4)"/><use xlink:href="#pine" transform="translate(528 126) scale(0.7)"/><use xlink:href="#pine" transform="translate(538 137) scale(1)"/><use xlink:href="#pine" transform="translate(548 132) scale(1)"/><use xlink:href="#pine" transform="translate(558 124) scale(0.7)"/><use xlink:href="#pine" transform="translate(568 125) scale(1.4)"/><use xlink:href="#pine" transform="translate(578 132) scale(1)"/><use xlink:href="#pine" transform="translate(588 130) scale(1.4)"/><use xlink:href="#pine" transform="translate(598 126) scale(1.4)"/><use xlink:href="#pine" transform="translate(608 133) scale(1.4)"/><use xlink:href="#pine" transform="translate(618 135) scale(0.7)"/><use xlink:href="#pine" transform="translate(628 129) scale(1)"/><use xlink:href="#pine" transform="translate(638 135) scale(1.4)"/><use xlink:href="#pine" transform="translate(648 114) scale(0.7)"/><use xlink:href="#pine" transform="translate(658 113) scale(1)"/><use xlink:href="#pine" transform="translate(668 123) scale(1.4)"/><use xlink:href="#pine" transform="translate(678 123) scale(1.4)"/><use xlink:href="#pine" transform="translate(688 121) scale(1.4)"/><use xlink:href="#pine" transform="translate(698 105) scale(1.4)"/><use xlink:href="#pine" transform="translate(708 114) scale(1)"/><use xlink:href="#pine" transform="translate(718 111) scale(1)"/><use xlink:href="#pine" transform="translate(728 115) scale(1)"/><use xlink:href="#pine" transform="translate(738 108) scale(1.4)"/><use xlink:href="#pine" transform="translate(748 105) scale(1)"/><use xlink:href="#pine" transform="translate(758 113) scale(1.4)"/><path d="M364 120h52v12h42v10h37v14h193v-15h41v-16h40v60H364z"/></g>
+<rect width="764" height="176" fill="url(#dusk)"/>
+<g transform="translate(532 48) scale(4)" shape-rendering="crispEdges">
+<path fill="#10132d" d="M0 2h3V0h9v1h3v1h2V1h3V0h9v2h3v19H19v2h-6v-2H0z"/>
+<path fill="#62b79c" d="M1 4h30v16H18v1h-4v-1H1z"/>
+<path fill="#cbe5cb" d="M2 3h28v16H18v1h-4v-1H2z"/>
+<path fill="#fff3d7" d="M3 1h9v1h2v1h1v15h-3v-1H3zM17 3h1V2h2V1h9v16h-9v1h-3z"/>
+<path fill="#759c90" d="M5 5h8v1H5zM5 8h8v1H5zM5 11h6v1H5zM19 6h8v1h-8zM19 9h7v1h-7zM19 12h8v1h-8z"/>
+<path fill="#f48471" d="M23 0h4v9h-1V8h-2v1h-1z"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif"><rect x="20" y="22" width="36" height="36" fill="#a6cdab" rx="10"/>
+<path transform="translate(22 24)" fill="#16241c" d="M8 12h5c1-5 4-9 9-9 6 0 6 6 2 6-3 0-2-4-3-4-1.5 0-2 3-3 7h5l-.6 2.5h-5L16 22c-1 5-3.5 8-8 8-6 0-6-6-2-6 3 0 2 4 3 4 1.3 0 1.7-3 2-5l1.6-8.5H7.4Z"/><circle cx="45" cy="47" r="3" fill="#16241c"/>
+<text x="67" y="49" fill="#faf7ff" font-weight="700" font-size="26">Folio</text>
+<g font-size="17" fill="#e3e5ff"><text x="20" y="87">Ask questions about your documents.</text><text x="20" y="111">Open a citation to read the original passage.</text></g>
+<text x="20" y="151" fill="#a6dfbf" font-family="Courier New,monospace" font-size="14" font-weight="700">Django · ChromaDB · Ollama · RAG</text></g></g>
+<rect x=".6" y=".6" width="762.8" height="174.8" rx="13" fill="none" stroke="#a6dfbf" stroke-opacity=".46"/></svg>
